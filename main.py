@@ -2,11 +2,11 @@
 
 One funny line, at most 140 characters, ending with a period: the
 midnight text a pillow sends the person sleeping on it. The pillow
-opens like a fed-up coworker ("per my last fluff"), names the exact
-load it is carrying (214 unresolved thoughts), and lands the twist
-in the final clause, where the all-night meeting turns out to have
-been a dream all along. 113 of the 140 characters; the rest is
-breathing room the punchline does not need.
+files a deadpan midnight update about the left earbud lost in its
+seam again, and lands the twist in the final clause: the earbud has
+stayed rent-free longer than the sleeper's last relationship. 117
+of the 140 characters; the rest is breathing room the punchline
+does not need.
 
 This module's only job is to write that line out byte-for-byte,
 deterministically, on every run.
@@ -20,8 +20,8 @@ DEFAULT_OUTPUT_DIR = "/output"
 OUTPUT_DIR_ENV = "MAKEFUN_OUTPUT_DIR"
 
 LINE = (
-    "Per my last fluff, your head has brought 214 unresolved "
-    "thoughts to bed and this meeting could have been a dream."
+    "Midnight update from your pillow: your left earbud is in my "
+    "seam again, rent-free longer than your last relationship."
 )
 
 
