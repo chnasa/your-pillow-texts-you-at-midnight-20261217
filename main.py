@@ -3,8 +3,8 @@
 One funny line, at most 140 characters, ending with a period: the
 midnight text a pillow sends the person sleeping on it. The pillow
 files a deadpan midnight update about the left earbud lost in its
-seam again, and lands the twist in the final clause: the earbud has
-stayed rent-free longer than the sleeper's last relationship. 117
+seam again, and lands the twist in the final clause: the earbud is
+being kept as collateral until the sleeper fluffs the pillow. 124
 of the 140 characters; the rest is breathing room the punchline
 does not need.
 
@@ -21,7 +21,7 @@ OUTPUT_DIR_ENV = "MAKEFUN_OUTPUT_DIR"
 
 LINE = (
     "Midnight update from your pillow: your left earbud is in my "
-    "seam again, rent-free longer than your last relationship."
+    "seam again, and I'm keeping it as collateral until you fluff me."
 )
 
 
